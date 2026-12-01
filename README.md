@@ -1,2 +1,2 @@
-# R-S-info-Tech
-Price Comparison
+# AnalyticsTool
+## Price Comparison Tool
